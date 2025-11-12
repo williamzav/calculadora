@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Triplo / Cuádruplo</title>
+
+  <!-- Estilos compilados en el bundle -->
+  <link rel="stylesheet" href="./dist/public/css/main.css">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <div class="card shadow-lg border-0 rounded-4 p-4 mx-auto" style="max-width: 900px;">
+      <div class="row g-4">
+        
+        <!-- COLUMNA IZQUIERDA -->
+        <div class="col-md-4">
+          <h5 class="text-primary fw-bold mb-3">Opciones</h5>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Seleccionar operación</label>
+            <select id="mode" class="form-select shadow-sm">
+              <option value="triplo">Triplo</option>
+              <option value="cuadruplo">Cuádruplo</option>
+              <option value="ambos">Ambos</option>
+            </select>
+          </div>
+
+          <h6 class="fw-bold text-secondary mt-4">Historial</h6>
+          <div id="history" class="history-box border rounded-3 p-2 bg-white small shadow-sm" style="height: 150px; overflow-y: auto;"></div>
+
+          <button id="clearHistory" class="btn btn-outline-secondary btn-sm w-100 mt-3">Limpiar historial</button>
+        </div>
+
+        <!-- COLUMNA DERECHA -->
+        <div class="col-md-8">
+          <h4 class="fw-bold text-primary mb-3">Calculadora</h4>
+
+          <div class="input-group mb-3 shadow-sm">
+            <input id="expr" type="text" class="form-control" placeholder="Ejemplo: 2*(3+4/2)">
+            <button id="gen" class="btn btn-primary fw-semibold">Generar</button>
+          </div>
+
+          <div id="generatedList" class="border rounded-3 bg-white p-3 mb-3 shadow-sm" style="min-height: 120px;">
+            <p class="text-muted small m-0">Aquí aparecerán los resultados generados...</p>
+          </div>
+
+          <div class="result-box text-center border border-3 border-primary rounded-4 p-4 bg-gradient shadow">
+            <h1 id="resultMain" class="fw-bold display-4 text-dark">—</h1>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Tu bundle principal -->
+  <script  src="bundle.js"></script>
+</body>
+</html>
