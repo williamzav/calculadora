@@ -1,0 +1,27 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+}
+
+.card {
+  background: #ffffff;
+}
+
+.history-box {
+  font-family: monospace;
+  background-color: #f9fafb;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  transition: 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.result-box {
+  background: linear-gradient(135deg, #e0ecff, #ffffff);
+}
